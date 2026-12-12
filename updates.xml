@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
+  <app appid='fjieekplofdabkjdjmephndmkmchnimh'>
+    <updatecheck codebase='https://jenyjung-cloud.github.io/helsel-work-helper/helsel-work-helper-1.0.0.crx' hash_sha256='7c1ce9a689686c7a521946af642db75bbf5203fb26ed7a0f7c9f3c2b5fa7081b' version='1.0.0' />
+  </app>
+</gupdate>
